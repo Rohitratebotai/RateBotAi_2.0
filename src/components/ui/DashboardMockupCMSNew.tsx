@@ -669,10 +669,10 @@ export function DashboardMockupCMSNew({
   return (
     <div
       ref={dashboardRef}
-      className={`relative w-full bg-black overflow-visible ${className}`}
+      className={`relative w-full bg-[#1c0202] overflow-visible ${className}`}
     >
-      {/* <FloatingActivityCard visible={compositionReady} />
-      <FloatingInsightCard visible={compositionReady} /> */}
+      <FloatingActivityCard visible={compositionReady} />
+      <FloatingInsightCard visible={compositionReady} />
       <CMSChatMockup />
 
       <motion.div
@@ -872,7 +872,7 @@ export function DashboardMockupCMSNew({
                     </span>
                   </div>
 
-                  {/* <div className="mt-9 space-y-7">
+                  <div className="mt-9 space-y-7">
                     {progressData.map((item, index) => (
                       <div key={item.label}>
                         <div className="mb-2 flex justify-between">
@@ -903,9 +903,9 @@ export function DashboardMockupCMSNew({
                         </div>
                       </div>
                     ))}
-                  </div> */}
+                  </div> 
 
-                  {/* <div className="mt-9 flex items-center justify-between rounded-2xl bg-[#f7f8fa] px-5 py-4">
+                 <div className="mt-9 flex items-center justify-between rounded-2xl bg-[#f7f8fa] px-5 py-4">
                     <div>
                       <p className="text-[9px] font-semibold tracking-[0.12em] text-slate-400">
                         TOTAL CONVERSION
@@ -915,7 +915,7 @@ export function DashboardMockupCMSNew({
                     <div className="h-12 w-12 rounded-full bg-white p-2 shadow-sm">
                       <div className="h-full w-full rotate-45 rounded-full border-[5px] border-[#dce8f5] border-r-[#101a35] border-t-[#101a35]" />
                     </div>
-                  </div> */}
+                  </div>
                 </motion.div>
 
                 {/* Donut / pie chart */}
@@ -927,7 +927,7 @@ export function DashboardMockupCMSNew({
                   transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
                   className="rounded-[30px] bg-white p-7 shadow-[0_10px_35px_rgba(15,23,42,0.05)] sm:p-8"
                 >
-                  {/* <div className="flex items-start justify-between">
+                  <div className="flex items-start justify-between">
                     <div>
                       <p className="text-[11px] font-semibold tracking-[0.16em] text-slate-400">
                         BOOKING MIX
@@ -939,13 +939,13 @@ export function DashboardMockupCMSNew({
                     <span className="rounded-full bg-[#f2f5f9] px-3 py-1.5 text-[9px] font-semibold tracking-[0.08em] text-slate-500">
                       2026
                     </span>
-                  </div> */}
+                  </div>
 
-                  {/* <div className="mt-7 flex items-center justify-center">
+                  <div className="mt-7 flex items-center justify-center">
                     <DonutChart active={phase === "donut"} />
-                  </div> */}
+                  </div>
 
-                  {/* <div className="mt-7 grid grid-cols-2 gap-3">
+                  <div className="mt-7 grid grid-cols-2 gap-3">
                     {[
                       ["Direct", "43%"],
                       ["OTA", "31%"],
@@ -966,7 +966,7 @@ export function DashboardMockupCMSNew({
                         <p className="mt-0.5 text-sm font-semibold text-[#111a33]">{value}</p>
                       </motion.div>
                     ))}
-                  </div> */}
+                  </div>
                 </motion.div>
               </div>
             </motion.div>

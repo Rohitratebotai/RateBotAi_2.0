@@ -43,6 +43,9 @@
   .dark :focus-visible {
     @apply ring-navy-300 ring-offset-navy-900;
   }
+  .theme {
+    --animate-meteor: meteor 5s linear infinite;
+  }
 }
 
 @layer components {
@@ -153,4 +156,20 @@
 .review-track-right:hover,
 .review-track-left:hover {
   animation-play-state: paused;
+}
+
+@theme inline {
+  @keyframes meteor {
+  0% {
+    transform: rotate(var(--angle)) translateX(0);
+    opacity: 1;
+    }
+  70% {
+    opacity: 1;
+    }
+  100% {
+    transform: rotate(var(--angle)) translateX(-500px);
+    opacity: 0;
+    }
+  }
 }

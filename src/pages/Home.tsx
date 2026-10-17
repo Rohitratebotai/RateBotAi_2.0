@@ -1,60 +1,102 @@
-// import { Navbar } from '@/components/layout/Navbar';
-// import { Footer } from '@/components/layout/Footer';
-// import { Hero } from '@/components/home/Hero';
 import { TrustMetrics } from '@/components/home/TrustMetrics';
 import { ProblemSection } from '@/components/home/ProblemSection';
 import { PlatformOverview } from '@/components/home/PlatformOverview';
-// import { ProductsShowcase } from '@/components/home/ProductsShowcase';
-// import { DynamicPricingSection } from '@/components/home/DynamicPricingSection';
 import { DirectBookingSection } from '@/components/home/DirectBookingSection';
 import { IntegrationsSection } from '@/components/home/IntegrationsSection';
-import { HotelHighlights } from '@/components/home/HotelHighlights';
-// import { Testimonials } from '@/components/home/Testimonials';
-// import { FinalCTA } from '@/components/home/FinalCTA';
 import Reviews from '@/components/home/Reviews';
 import { OtaConnected } from '@/components/home/OtaConnected';
-import ProductShowcase from '@/components/home/ScrollMockupShowcase';
 import InfiniteScrollHero from '@/components/hero/InfiniteScrollHero';
-// import ThreeSlideScroll from '@/components/hero/ThreeSlides';
 import TrialComp from '@/components/trialComp/TrialComp';
-// import TrialComp2 from '@/components/trialComp/TrialComp2';
 import { MissionReveal } from '@/components/about/MissionReveal';
 import { AboutCTA } from '@/components/about';
-import DashboardMockupCMSNew from '@/components/ui/DashboardMockupCMSNew'
+import DashboardMockupCMSNew from '@/components/ui/DashboardMockupCMSNew';
+import LogoGrid from '@/components/home/LogoGrid';
+import ChannelDistributionNetwork from '@/components/home/ChannelDistributionNetwork.tsx';
+// import { Meteors } from '@/components/ui/meteors';
+import { Floating3DParticles } from '@/components/ui/floating-3d-particles';
+import SparklesPreview from '@/components/sparkles-demo';
+import VortexDemo from '@/components/vortex-demo';
 
 export function Home() {
-
   return (
-    <div className="relative min-h-screen bg-canvas overflow-x-hidden dark:bg-navy-900">
-
+    <div className="relative min-h-screen overflow-x-hidden bg-canvas">
       <main>
-        <InfiniteScrollHero />
-        <DashboardMockupCMSNew />
-        {/* <TrialComp2 /> */}
-        <TrialComp />
-        <section className="">
-
-          {/* Your next section */}
-          {/* <ThreeSlideScroll /> */}
-          {/* <Hero /> */}
-          {/* <ProductShowcase /> */}
-          <MissionReveal />
-          <OtaConnected />
-          <TrustMetrics />
-          <ProblemSection />
-          <PlatformOverview />
-          {/* <ProductsShowcase /> */}
-          {/* <DynamicPricingSection /> */}
-          <DirectBookingSection />
-          <IntegrationsSection />
-          <HotelHighlights />
-          {/* <Testimonials /> */}
-          <Reviews />
-          <AboutCTA />
-          {/* <FinalCTA /> */}
+        {/* Hero */}
+        <section data-header-bg="#080808">
+          <InfiniteScrollHero />
         </section>
 
+        <section data-header-bg="#ffffff" data-header-bg-dark="#05152D">
+          <LogoGrid />
+        </section>
+
+        {/* CMS Dashboard */}
+        <section data-header-bg="#080808">
+          <DashboardMockupCMSNew />
+        </section>
+
+        <section data-header-bg="#080808">
+          <VortexDemo />
+        </section>
+
+        <section data-header-bg="#ffffff">
+          <ChannelDistributionNetwork />
+        </section>
+
+        {/* Trial */}
+        {/* <section data-header-bg="#05152D">
+          <TrialComp />
+        </section> */}
+
+        {/* About and product sections */}
+        <section data-header-bg="#05152D">
+          <MissionReveal />
+        </section>
+
+        <section data-header-bg="#ffffff">
+          <OtaConnected />
+        </section>
+
+        <section data-header-bg="#ffffff">
+          <TrustMetrics />
+        </section>
+
+        <section data-header-bg="#ffffff">
+          <ProblemSection />
+        </section>
+
+        <section data-header-bg="#ffffff">
+          <PlatformOverview />
+        </section>
+
+        <section data-header-bg="#ffffff">
+          <DirectBookingSection />
+        </section>
+
+        <section data-header-bg="#ffffff">
+          <IntegrationsSection />
+        </section>
+
+        <section data-header-bg="#05152D">
+          <Reviews />
+        </section>
+
+        <section data-header-bg="#ffffff">
+          <AboutCTA />
+        </section>
+
+        <section data-header-bg="#080808">
+          <div className="relative flex h-[500px] w-full items-center justify-center overflow-hidden rounded-lg border">
+            <Floating3DParticles color="#080808" quantity={400} />
+            <div className="relative z-50 text-center">
+              <h2 className="text-5xl text-red-500 font-bold">Build Something Magical</h2>
+            </div>
+          </div>
+        </section>
+
+        <SparklesPreview />
+
       </main>
-    </div >
+    </div>
   );
 }

@@ -23,7 +23,7 @@ export function MissionReveal() {
         },
       });
 
-      tl.to('.mission-bg', { backgroundColor: '#071B3D', ease: 'none' })
+      tl.to('.mission-bg', { backgroundColor: '#05152D', ease: 'none' })
         .to('.mission-eyebrow', { opacity: 1, color: '#94A3B8', ease: 'none' }, '<')
         
         // Expanded top and bottom clip bounds (-10%) to account for descenders like 'y' and 'p'

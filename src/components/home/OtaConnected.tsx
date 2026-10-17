@@ -16,6 +16,7 @@ import img3 from '../../assets/booking.png';
 import img4 from '../../assets/goibibo.png';
 import img5 from '../../assets/yatra.png';
 import img6 from '../../assets/airbnb-logo.png';
+import { Globe } from "../ui/globe";
 
 function CheckIcon() {
     return (
@@ -49,7 +50,7 @@ export function OtaConnected() {
     ]
 
     return (
-        <section className="bg-canvas py-20 dark:bg-navy-900 lg:py-28">
+        <section className="bg-[#ffffff] py-20 dark:bg-navy-900 lg:py-28">
             <div className="container-px">
                 {/* =========================================
               TOP: THE CHALLENGE
@@ -141,7 +142,7 @@ export function OtaConnected() {
                 RIGHT: YOUR EXISTING COMPONENT
              ----------------------------------------- */}
                     <div className="w-full">
-                        <OrbitImages
+                        {/* <OrbitImages
                             images={images}
                             pathColorClassName = 'text-navy-900 dark:text-white'
                             shape="ellipse"
@@ -156,7 +157,8 @@ export function OtaConnected() {
                             fill
                             showPath
                             paused={false}
-                        />
+                        /> */}
+                        <Globe />
                     </div>
                 </div>
             </div>

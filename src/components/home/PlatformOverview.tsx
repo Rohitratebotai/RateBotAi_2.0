@@ -22,7 +22,7 @@ export function PlatformOverview() {
   const nodes = ecosystem.nodes;
 
   return (
-    <section id="platform" className="bg-canvas-subtle py-20 dark:bg-navy-950/50 lg:py-28">
+    <section id="platform" className="bg-bg-navy-900 py-20 dark:bg-navy-950/50 lg:py-28">
       <div className="container-px">
         <SectionHeading
           eyebrow="The Platform"
