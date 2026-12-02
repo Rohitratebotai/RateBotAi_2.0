@@ -6,7 +6,7 @@ import { useInView } from '@/hooks/useInView';
 export function TrustMetrics() {
   const { ref, inView } = useInView<HTMLDivElement>({ threshold: 0.4 });
   return (
-    <section className="border-y border-canvas-line bg-canvas-subtle py-12 dark:border-navy-700 dark:bg-navy-950/50">
+    <section className="border-y border-canvas-line bg-[#05152D] py-12 dark:border-navy-700 dark:bg-[ffffff]">
       <div ref={ref} className="container-px">
         <div className="grid grid-cols-2 gap-8 lg:grid-cols-4">
           {metrics.map((m, i) => (

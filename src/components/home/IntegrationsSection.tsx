@@ -12,7 +12,7 @@ export function IntegrationsSection() {
   const radius = 145;
 
   return (
-    <section className="bg-canvas-subtle py-20 dark:bg-navy-950/50 lg:py-28">
+    <section className="dark:bg-[#ffffff] py-20 bg-navy-950 lg:py-28">
       <div className="container-px">
         {/* Section Heading */}
         <SectionHeading

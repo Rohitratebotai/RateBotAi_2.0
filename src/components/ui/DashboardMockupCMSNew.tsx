@@ -517,7 +517,7 @@ function FloatingActivityCard({ visible }: { visible: boolean }) {
           : { opacity: 0, x: -45, y: 20, scale: 0.88 }
       }
       transition={{ duration: 0.75, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-      className="absolute left-0 top-[16%] z-20 hidden w-[185px] -translate-x-[18%] overflow-hidden rounded-[22px] border border-white/80 bg-white p-4 shadow-[0_18px_55px_rgba(15,23,42,0.12)] lg:block xl:w-[210px]"
+      className="absolute left-12 top-[16%] z-20 hidden w-[185px] -translate-x-[18%] overflow-hidden rounded-[22px] border border-white/80 bg-white p-4 shadow-[0_18px_55px_rgba(15,23,42,0.12)] lg:block xl:w-[210px]"
     >
       <div className="flex items-center justify-between">
         <p className="text-[9px] font-semibold tracking-[0.13em] text-slate-400">RECENT ACTIVITY</p>
@@ -555,7 +555,7 @@ function FloatingInsightCard({ visible }: { visible: boolean }) {
           : { opacity: 0, x: 45, y: 20, scale: 0.88 }
       }
       transition={{ duration: 0.75, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
-      className="absolute right-0 top-[12%] z-20 hidden w-[185px] translate-x-[18%] overflow-hidden rounded-[22px] border border-white/80 bg-white p-4 shadow-[0_18px_55px_rgba(15,23,42,0.12)] lg:block xl:w-[210px]"
+      className="absolute right-12 top-[12%] z-20 hidden w-[185px] translate-x-[18%] overflow-hidden rounded-[22px] border border-white/80 bg-white p-4 shadow-[0_18px_55px_rgba(15,23,42,0.12)] lg:block xl:w-[210px]"
     >
       <div className="flex items-center justify-between">
         <div>
@@ -669,7 +669,7 @@ export function DashboardMockupCMSNew({
   return (
     <div
       ref={dashboardRef}
-      className={`relative w-full bg-[#1c0202] overflow-visible ${className}`}
+      className={`relative w-full bg-[#ffffff] overflow-visible ${className}`}
     >
       <FloatingActivityCard visible={compositionReady} />
       <FloatingInsightCard visible={compositionReady} />

@@ -6,11 +6,11 @@ import { IntegrationsSection } from '@/components/home/IntegrationsSection';
 import Reviews from '@/components/home/Reviews';
 import { OtaConnected } from '@/components/home/OtaConnected';
 import InfiniteScrollHero from '@/components/hero/InfiniteScrollHero';
-import TrialComp from '@/components/trialComp/TrialComp';
-import { MissionReveal } from '@/components/about/MissionReveal';
+// import TrialComp from '@/components/trialComp/TrialComp';
+// import { MissionReveal } from '@/components/about/MissionReveal';
 import { AboutCTA } from '@/components/about';
 import DashboardMockupCMSNew from '@/components/ui/DashboardMockupCMSNew';
-import LogoGrid from '@/components/home/LogoGrid';
+// import LogoGrid from '@/components/home/LogoGrid';
 import ChannelDistributionNetwork from '@/components/home/ChannelDistributionNetwork.tsx';
 // import { Meteors } from '@/components/ui/meteors';
 import { Floating3DParticles } from '@/components/ui/floating-3d-particles';
@@ -26,17 +26,13 @@ export function Home() {
           <InfiniteScrollHero />
         </section>
 
-        <section data-header-bg="#ffffff" data-header-bg-dark="#05152D">
+        {/* <section data-header-bg="#ffffff" data-header-bg-dark="#05152D">
           <LogoGrid />
-        </section>
+        </section> */}
 
         {/* CMS Dashboard */}
-        <section data-header-bg="#080808">
+        <section data-header-bg="#ffffff">
           <DashboardMockupCMSNew />
-        </section>
-
-        <section data-header-bg="#080808">
-          <VortexDemo />
         </section>
 
         <section data-header-bg="#ffffff">
@@ -49,17 +45,17 @@ export function Home() {
         </section> */}
 
         {/* About and product sections */}
-        <section data-header-bg="#05152D">
+        {/* <section data-header-bg="#05152D">
           <MissionReveal />
-        </section>
+        </section> */}
 
-        <section data-header-bg="#ffffff">
+        <section data-header-bg="#05152D">
           <OtaConnected />
         </section>
 
-        <section data-header-bg="#ffffff">
+        {/* <section data-header-bg="#ffffff">
           <TrustMetrics />
-        </section>
+        </section> */}
 
         <section data-header-bg="#ffffff">
           <ProblemSection />
@@ -85,13 +81,17 @@ export function Home() {
           <AboutCTA />
         </section>
 
-        <section data-header-bg="#080808">
+        {/* <section data-header-bg="#080808">
           <div className="relative flex h-[500px] w-full items-center justify-center overflow-hidden rounded-lg border">
             <Floating3DParticles color="#080808" quantity={400} />
             <div className="relative z-50 text-center">
               <h2 className="text-5xl text-red-500 font-bold">Build Something Magical</h2>
             </div>
           </div>
+        </section> */}
+
+        <section data-header-bg="#080808">
+          <VortexDemo />
         </section>
 
         <SparklesPreview />

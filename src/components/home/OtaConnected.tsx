@@ -50,7 +50,7 @@ export function OtaConnected() {
     ]
 
     return (
-        <section className="bg-[#ffffff] py-20 dark:bg-navy-900 lg:py-28">
+        <section className="bg-[#05152D] py-20 dark:bg-navy-900 lg:py-28">
             <div className="container-px">
                 {/* =========================================
               TOP: THE CHALLENGE

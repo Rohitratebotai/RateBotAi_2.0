@@ -172,8 +172,8 @@ export function Navbar() {
     onDark === null
       ? undefined
       : onDark
-        ? 'text-white hover:bg-white/10'
-        : 'text-navy-800 hover:bg-navy-50';
+        ? 'text-white hover:bg-white/10 hidden'
+        : 'text-navy-800 hover:bg-navy-50 hidden';
 
   return (
     <>

@@ -60,7 +60,7 @@ export function DirectBookingSection() {
             {directBooking.benefits.map((b) => (
               <li
                 key={b}
-                className="flex items-center gap-2.5 rounded-xl border border-canvas-line bg-canvas-subtle px-4 py-3 text-sm text-navy-700 dark:border-navy-700 dark:bg-navy-800/60 dark:text-navy-100"
+                className="flex items-center gap-2.5 rounded-xl border border-canvas-line  px-4 py-3 text-sm text-navy-700 dark:border-navy-700 dark:bg-navy-800 dark:text-navy-100"
               >
                 <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-navy-900 text-white dark:bg-white dark:text-navy-900">
                   <Check size={11} strokeWidth={3} />
